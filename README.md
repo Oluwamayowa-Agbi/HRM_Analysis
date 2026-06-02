@@ -1,6 +1,8 @@
 # High-Resolution Melting (HRM) Digital Analytical Core
 ## Facility: GeneLab Bioscience | Molecular Assays Development
 
+![Pipeline Workflow Diagram](banner_hrm.png)
+
 ### 📉 Overview
 This analytical module processes digitized raw data streams generated from chemical High-Resolution Melting (HRM) thermocycler hardware platforms. It provides automated normalization, melting-temperature ($T_m$) extraction, derivative calculation, and cluster classification algorithms to automate genotyping calls.
 
